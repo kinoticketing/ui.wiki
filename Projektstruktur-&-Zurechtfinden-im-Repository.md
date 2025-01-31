@@ -1,5 +1,3 @@
-# Projektstruktur & Zurechtfinden im Repository
-
 ## Übersicht
 Dieses Repository enthält das Frontend des Kinoticketreservierungssystems, aufgebaut mit SvelteKit.
 
