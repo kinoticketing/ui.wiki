@@ -1,21 +1,18 @@
 ## Übersicht
-Dieses Repository enthält das Frontend des Kinoticketreservierungssystems, aufgebaut mit SvelteKit.
+Dieses Repository enthält das Kinoticketreservierungssystems, aufgebaut mit SvelteKit als Fullstack Lösung.
 
 ## Hauptverzeichnisse
 
 ### `/src`
 Der Hauptordner für den Quellcode:
 - `/lib` - Wiederverwendbare Komponenten und Funktionen
-- `/routes` - SvelteKit Routing und Seitenkomponenten
+- `/routes` - SvelteKit Routing und Seitenkomponenten inklusive Backend
 - `app.html` - Base HTML Template
 - `app.css` - Globale Styles
 - `hooks.server.ts` - Server-seitige Hooks
 
 ### `/static`
-Statische Assets wie Bilder, Fonts und andere Medien.
-
-### `/tests`
-Enthält die Testdateien für das Projekt.
+Statische Assets wie Bilder.
 
 ## Konfigurationsdateien
 - `svelte.config.js` - SvelteKit Konfiguration
@@ -28,10 +25,3 @@ Enthält die Testdateien für das Projekt.
 - `.github/` - GitHub Workflows und Pull Request Templates
 - `.prettierrc` - Code Formatting Konfiguration
 - `eslint.config.js` - Linting Regeln
-
-## Build
-- `.svelte-kit/` - Generierte Build-Dateien (nicht editieren)
-- `.vercel/` - Vercel Deployment Konfiguration
-
-## Docker
-- `dockerfile` - Container-Definition für Deployment
