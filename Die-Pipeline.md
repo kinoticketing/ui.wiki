@@ -15,7 +15,7 @@ Vercel ist in GitHub Actions integriert und eine Cloud-Plattform, die sich auf d
 Durch diese Funktionen erleichtert Vercel Entwicklern das schnelle Erstellen, Testen und Bereitstellen von Webprojekten mit minimalem Aufwand. 
 
 ## Automatisches Testing
-Wir haben einen Workflow ([test.yml](https://github.com/kinoticketing/ui/blob/main/.github/workflows/test.yml)), der bei jedem Push auf das Repository `npm run test` ausführt und somit überprüft, ob alle Tests erfolrgeich ausgeführt werden.
+Wir haben einen Workflow ([`test.yml`](https://github.com/kinoticketing/ui/blob/main/.github/workflows/test.yml)), der bei jedem Push auf das Repository `npm run test` ausführt und somit überprüft, ob alle Tests erfolrgeich ausgeführt werden.
 
 ```yml
 name: Run Tests
