@@ -21,4 +21,4 @@ Du bist neu dabei? So kommst du ins Projekt:
 * 📖 Projektstruktur erkunden
 * 🛠️ Entwicklungsumgebung einrichten
 
-_Zuletzt aktualisiert: Januar 2025_
+_Zuletzt aktualisiert: Februar 2025_
