@@ -1,6 +1,3 @@
-> [!CAUTION]
-> Diese Seite befindet sich noch in Entwicklung und muss reviewed werden.
-
 Wir benutzen GitHub Actions für CI/CD und [Vercel](https://vercel.com) für das Deployment. 
 
 ## Unser Deployment mit Vercel
@@ -15,7 +12,7 @@ Vercel ist in GitHub Actions integriert und eine Cloud-Plattform, die sich auf d
 Durch diese Funktionen erleichtert Vercel Entwicklern das schnelle Erstellen, Testen und Bereitstellen von Webprojekten mit minimalem Aufwand. 
 
 ## Automatisches Testing
-Wir haben einen Workflow ([`test.yml`](https://github.com/kinoticketing/ui/blob/main/.github/workflows/test.yml)), der bei jedem Push auf das Repository `npm run test` ausführt und somit überprüft, ob alle Tests erfolrgeich ausgeführt werden.
+Wir haben einen Workflow ([`test.yml`](https://github.com/kinoticketing/ui/blob/main/.github/workflows/test.yml)), der bei jedem Push auf das Repository `npm run test` ausführt und somit überprüft, ob alle Tests erfolrgeich ausgeführt werden. Mit einem Badge im README (![Test Status](https://github.com/kinoticketing/ui/actions/workflows/test.yml/badge.svg)) wird angezeigt, ob die Tests aktuell grün laufen.
 
 ```yml
 name: Run Tests
