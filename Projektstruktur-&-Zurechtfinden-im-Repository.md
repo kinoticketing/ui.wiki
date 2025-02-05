@@ -1,6 +1,3 @@
-> [!CAUTION]
-> Diese Seite muss noch finalisiert werden!
-
 ## Übersicht
 Dieses Repository enthält das Kinoticketreservierungssystems, aufgebaut mit SvelteKit als Fullstack Lösung.
 
