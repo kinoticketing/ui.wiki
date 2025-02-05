@@ -1,11 +1,8 @@
-> [!CAUTION]
-> Diese Seite befindet sich noch in Entwicklung und muss überprüft werden.
-
 ## Voraussetzungen
 - Node.js (Version 16 oder höher)
 - npm (kommt mit Node.js)
 - Git
-- PostgreSQL Datenbank (lokal oder remote)
+- PostgreSQL Datenbank
 
 ## Installation
 
@@ -38,6 +35,7 @@ GITHUB_SECRET=your_github_secret
 
 # APIs
 VITE_OMDB_API_KEY=your_omdb_api_key
+TMDB_API_KEY=your_tmbd_api_key
 
 # PayPal
 PAYPAL_CLIENT_ID=your_paypal_client_id 
