@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> TODO: Noch angeben, wo die Bibliotheken genutzt werden.
-
 ## Ausschnitt aus der `package.json`
 Hier ist ein Ausschnitt aus unserer [`package.json`](https://github.com/kinoticketing/ui/blob/main/package.json) Datei zu sehen. Diese enthält alle unsere genutzten Bibliotheken und werden in den unteren Abschnitten kurz erklärt.
 
